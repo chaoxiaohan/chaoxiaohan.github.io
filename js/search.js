@@ -123,6 +123,12 @@ class BlogSearch {
       let score = 0;
       let matchedText = '';
       let excerpt = item.excerpt;
+      const matchesTag = tag => tag.toLowerCase().includes(lowercaseQuery);
+      const matchedTags = item.tags.filter(matchesTag);
+      if (!matchedTags.length) {
+        const alias = (item.tagAliases || []).find(matchesTag);
+        if (alias) matchedTags.push(alias);
+      }
       
       if (mode === 'exact') {
         // 精确搜索：只搜索标题和标签
@@ -133,9 +139,6 @@ class BlogSearch {
         }
         
         // 标签匹配
-        const matchedTags = item.tags.filter(tag => 
-          tag.toLowerCase().includes(lowercaseQuery)
-        );
         if (matchedTags.length > 0) {
           score += 5 * matchedTags.length;
           matchedText = matchedText || matchedTags.join(', ');
@@ -158,9 +161,6 @@ class BlogSearch {
         }
         
         // 标签匹配
-        const matchedTags = item.tags.filter(tag => 
-          tag.toLowerCase().includes(lowercaseQuery)
-        );
         if (matchedTags.length > 0) {
           score += 5 * matchedTags.length;
           matchedText = matchedText || matchedTags.join(', ');
