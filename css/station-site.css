@@ -262,7 +262,7 @@
 .bio-card strong { font-weight: bold; color: var(--ink) }
 .bio-guide li, .bio-projects li { color: var(--muted); line-height: 1.65 }
 .bio-guide li { position: relative; padding: 10px 0 12px 77px; margin-top: 8px }
-.bio-guide li::before { content: ''; position: absolute; top: 50%; left: 0; translate: 0 -50%; width: 67px; height: 67px; background: url('../images/station/electronics.webp') 0 50% / 300% 100% no-repeat; transition: transform .35s }
+.bio-guide li::before { content: ''; position: absolute; top: 50%; left: 0; translate: 0 -50%; width: 67px; height: 67px; background: var(--station-art, url('../images/station/electronics.webp')) 0 50% / 300% 100% no-repeat; transition: transform .35s }
 .bio-guide li:nth-child(2)::before { background-position-x: 100% }
 .bio-guide li:nth-child(3)::before { background-position-x: 50% }
 .bio-guide li:hover::before { transform: rotate(-7deg) scale(1.1) }

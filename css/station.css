@@ -229,7 +229,7 @@
   aspect-ratio: 1;
   translate: 0 -50%;
   z-index: -1;
-  background: url('../images/station/electronics.webp') var(--art) center/300% 100% no-repeat;
+  background: var(--station-art, url('../images/station/electronics.webp')) var(--art) center/300% 100% no-repeat;
   filter: drop-shadow(0 9px 8px #15315724);
 }
 .station-course h3 { font-size: clamp(16px,1.38vw,21px); line-height: 1.35; font-weight: bold; max-width: 68% }

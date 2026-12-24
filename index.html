@@ -7,6 +7,38 @@
 <head>
   <meta charset="utf-8">
   
+    <script>
+      (() => {
+        const timeout = 4000;
+        const root = document.documentElement;
+        const art = new Image();
+        const useLocalArt = () => root.style.removeProperty('--station-art');
+        art.onerror = useLocalArt;
+        art.src = "https://picgo-chaoxiaohan.oss-cn-qingdao.aliyuncs.com/img/choshokan-station-electronics-756f845991e2.webp";
+        root.style.setProperty('--station-art', 'url("' + art.src + '")');
+        setTimeout(() => {
+          if (!art.naturalWidth) useLocalArt();
+        }, timeout);
+
+        // Listen before the first hero image can finish or fail.
+        function useLocalScene(img) {
+          const local = img.dataset?.stationFallback;
+          if (!local) return;
+          delete img.dataset.stationFallback;
+          img.src = local;
+        }
+        document.addEventListener('error', event => useLocalScene(event.target), true);
+        document.addEventListener('DOMContentLoaded', () => {
+          setTimeout(() => {
+            for (const img of document.querySelectorAll('img[data-station-fallback]')) {
+              if (!img.naturalWidth) useLocalScene(img);
+            }
+          }, timeout);
+        });
+      })();
+    </script>
+  
+  
   
   
 <!-- Gaug.es Analytics -->
@@ -76,8 +108,8 @@
   
     <link rel="preload" href="/css/fonts/StationTitle.ttf" as="font" type="font/ttf" crossorigin>
   
-  <link rel="stylesheet" href="/css/station.53f21f91638a.css">
-  <link rel="stylesheet" href="/css/station-site.8d05c5a87427.css">
+  <link rel="stylesheet" href="/css/station.ca1159259ba9.css">
+  <link rel="stylesheet" href="/css/station-site.2f773660d7e7.css">
   
 <meta name="generator" content="Hexo 7.3.0"></head>
 
@@ -177,8 +209,8 @@
   
     <section class="station" aria-labelledby="station-title">
   <div class="station-scene" aria-hidden="true">
-    <img class="station-day" src="/images/station/day.webp" alt="" fetchpriority="high">
-    <img class="station-night" src="/images/station/night.webp" alt="" fetchpriority="low">
+    <img class="station-day" src="https://picgo-chaoxiaohan.oss-cn-qingdao.aliyuncs.com/img/choshokan-station-day-6f473b3863df.webp" data-station-fallback="/images/station/day.webp" alt="" fetchpriority="high">
+    <img class="station-night" src="https://picgo-chaoxiaohan.oss-cn-qingdao.aliyuncs.com/img/choshokan-station-night-f43de4fcf819.webp" data-station-fallback="/images/station/night.webp" alt="" fetchpriority="low">
     <span class="station-lamp"></span>
     <span class="station-lamp right-lamp"></span>
   </div>
