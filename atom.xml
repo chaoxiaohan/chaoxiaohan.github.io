@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>超小韓の个人博客</title>
+  
+  <subtitle>生活明朗，万物可爱</subtitle>
+  <link href="https://blog.choshokan.cyou/atom.xml" rel="self"/>
+  
+  <link href="https://blog.choshokan.cyou/"/>
+  <updated>2026-07-02T05:43:48.278Z</updated>
+  <id>https://blog.choshokan.cyou/</id>
+  
+  <author>
+    <name>超小韓</name>
+    
+  </author>
+  
+  <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>将 YOLO11 的 ONNX 转换为 MaixCAM2 可运行的 MUD 模型</title>
+    <link href="https://blog.choshokan.cyou/2026/07/02/onnx_to_mud/"/>
+    <id>https://blog.choshokan.cyou/2026/07/02/onnx_to_mud/</id>
+    <published>2026-07-01T16:00:00.000Z</published>
+    <updated>2026-07-02T05:43:48.278Z</updated>
+    
+    
+    <summary type="html">使用 Docker 中的 Pulsar2 工具链，将 YOLO11n ONNX 模型量化并转换为 MaixCAM2 MaixPy 可加载的 MUD 模型。</summary>
+    
+    
+    
+    <category term="MaixCam2" scheme="https://blog.choshokan.cyou/categories/MaixCam2/"/>
+    
+    
+    <category term="YOLO11" scheme="https://blog.choshokan.cyou/tags/YOLO11/"/>
+    
+    <category term="ONNX" scheme="https://blog.choshokan.cyou/tags/ONNX/"/>
+    
+    <category term="MUD" scheme="https://blog.choshokan.cyou/tags/MUD/"/>
+    
+    <category term="MaixCAM2" scheme="https://blog.choshokan.cyou/tags/MaixCam2/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>YOLOV11离线训练</title>
+    <link href="https://blog.choshokan.cyou/2026/07/01/yolov11_train/"/>
+    <id>https://blog.choshokan.cyou/2026/07/01/yolov11_train/</id>
+    <published>2026-06-30T16:00:00.000Z</published>
+    <updated>2026-07-01T16:00:10.270Z</updated>
+    
+    
+    <summary type="html">详细介绍了YOLOV11如何训练自己的数据集并转换为onnx</summary>
+    
+    
+    
+    <category term="YOLO" scheme="https://blog.choshokan.cyou/categories/YOLO/"/>
+    
+    
+    <category term="OpenCV" scheme="https://blog.choshokan.cyou/tags/OpenCV/"/>
+    
+    <category term="YOLO11" scheme="https://blog.choshokan.cyou/tags/YOLO11/"/>
+    
+    <category term="PyTorch" scheme="https://blog.choshokan.cyou/tags/Pytorch/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470常用图表</title>
+    <link href="https://blog.choshokan.cyou/2026/05/24/GD32F470_DateSheet/"/>
+    <id>https://blog.choshokan.cyou/2026/05/24/GD32F470_DateSheet/</id>
+    <published>2026-05-24T13:00:00.000Z</published>
+    <updated>2026-05-24T14:13:41.931Z</updated>
+    
+    
+    <summary type="html">该文章列举了GD32F470VExx常用的数据图表</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="Datasheet" scheme="https://blog.choshokan.cyou/tags/Datasheet/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（十二）SDIO</title>
+    <link href="https://blog.choshokan.cyou/2026/02/28/GD32F470-12-SDIO/"/>
+    <id>https://blog.choshokan.cyou/2026/02/28/GD32F470-12-SDIO/</id>
+    <published>2026-02-28T06:00:00.000Z</published>
+    <updated>2026-02-28T05:43:24.167Z</updated>
+    
+    
+    <summary type="html">本文详细讲解了GD32F470的SDIO接口，涵盖SD卡协议基础、命令响应机制、卡初始化流程以及使用SDIO外设配合DMA读写SD卡数据的库函数开发实战。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="SDIO" scheme="https://blog.choshokan.cyou/tags/SDIO/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（十一）RTC</title>
+    <link href="https://blog.choshokan.cyou/2026/02/28/GD32F470-11-RTC/"/>
+    <id>https://blog.choshokan.cyou/2026/02/28/GD32F470-11-RTC/</id>
+    <published>2026-02-27T16:00:00.000Z</published>
+    <updated>2026-02-28T05:37:18.782Z</updated>
+    
+    
+    <summary type="html">本文介绍了GD32F470的实时时钟（RTC）模块，包括备份域访问、时钟源选择（LSE）、时间日期的配置方法，并提供了完整的初始化与闹钟设置代码示例。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="RTC" scheme="https://blog.choshokan.cyou/tags/RTC/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（十）DMA</title>
+    <link href="https://blog.choshokan.cyou/2026/02/27/GD32F470-10-DMA/"/>
+    <id>https://blog.choshokan.cyou/2026/02/27/GD32F470-10-DMA/</id>
+    <published>2026-02-27T14:00:00.000Z</published>
+    <updated>2026-02-27T14:36:56.902Z</updated>
+    
+    
+    <summary type="html">本文介绍GD32F470的DMA直接存储器访问控制器，阐述其传输模式与外设请求机制，并通过串口DMA发送/接收的示例代码演示其配置方法。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="DMA" scheme="https://blog.choshokan.cyou/tags/DMA/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（九）ADC</title>
+    <link href="https://blog.choshokan.cyou/2026/02/27/GD32F470-9-ADC/"/>
+    <id>https://blog.choshokan.cyou/2026/02/27/GD32F470-9-ADC/</id>
+    <published>2026-02-27T01:00:00.000Z</published>
+    <updated>2026-02-27T14:36:48.408Z</updated>
+    
+    
+    <summary type="html">本文介绍GD32F470的ADC模数转换器，包括其主要特性、单通道采样配置步骤以及如何通过软件触发和查询模式读取电压值。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="ADC" scheme="https://blog.choshokan.cyou/tags/ADC/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（八）SPI/I2S</title>
+    <link href="https://blog.choshokan.cyou/2026/02/27/GD32F470-8-SPI/"/>
+    <id>https://blog.choshokan.cyou/2026/02/27/GD32F470-8-SPI/</id>
+    <published>2026-02-26T16:00:00.000Z</published>
+    <updated>2026-02-27T14:36:36.516Z</updated>
+    
+    
+    <summary type="html">本文介绍GD32F470的SPI/I2S音频接口，涵盖全双工/单工模式配置、信号线描述以及不同运行模式的选择。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="SPI" scheme="https://blog.choshokan.cyou/tags/SPI/"/>
+    
+    <category term="I2S" scheme="https://blog.choshokan.cyou/tags/I2S/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（七）IIC</title>
+    <link href="https://blog.choshokan.cyou/2026/02/26/GD32F470-7-IIC/"/>
+    <id>https://blog.choshokan.cyou/2026/02/26/GD32F470-7-IIC/</id>
+    <published>2026-02-26T15:00:00.000Z</published>
+    <updated>2026-02-27T13:06:26.323Z</updated>
+    
+    
+    <summary type="html">介绍GD32F470的I2C总线模块，详述主机与从机工作模式的软件流程、状态位监控及DMA支持特性。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="I2C" scheme="https://blog.choshokan.cyou/tags/I2C/"/>
+    
+    <category term="SMBus" scheme="https://blog.choshokan.cyou/tags/SMBus/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（六）定时器</title>
+    <link href="https://blog.choshokan.cyou/2026/02/21/GD32F470-6-TIMERx/"/>
+    <id>https://blog.choshokan.cyou/2026/02/21/GD32F470-6-TIMERx/</id>
+    <published>2026-02-20T16:00:00.000Z</published>
+    <updated>2026-02-27T13:06:26.318Z</updated>
+    
+    
+    <summary type="html">深入探讨GD32F470的定时器（TIMER）功能，包含时钟源选择、基本定时中断配置以及固件库函数的使用示例。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="Timer" scheme="https://blog.choshokan.cyou/tags/Timer/"/>
+    
+    <category term="PWM" scheme="https://blog.choshokan.cyou/tags/PWM/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（五）串口</title>
+    <link href="https://blog.choshokan.cyou/2026/02/12/GD32F470-5-USART/"/>
+    <id>https://blog.choshokan.cyou/2026/02/12/GD32F470-5-USART/</id>
+    <published>2026-02-12T07:00:00.000Z</published>
+    <updated>2026-02-27T13:06:26.314Z</updated>
+    
+    
+    <summary type="html">本文介绍了GD32F470的USART串口通信，包括配置方法、数据收发、printf重定向及详细的固件库函数说明，帮助开发者快速实现串口应用。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="USART" scheme="https://blog.choshokan.cyou/tags/USART/"/>
+    
+    <category term="UART" scheme="https://blog.choshokan.cyou/tags/UART/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（四）中断（EXTI）</title>
+    <link href="https://blog.choshokan.cyou/2026/02/12/GD32F470-4-EXTI/"/>
+    <id>https://blog.choshokan.cyou/2026/02/12/GD32F470-4-EXTI/</id>
+    <published>2026-02-11T16:00:00.000Z</published>
+    <updated>2026-02-27T13:06:26.313Z</updated>
+    
+    
+    <summary type="html">深入了解GD32F470的中断系统，涵盖NVIC优先级配置、外部中断（EXTI）触发机制以及如何实现按键触发外部中断。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="EXTI" scheme="https://blog.choshokan.cyou/tags/EXTI/"/>
+    
+    <category term="Interrupt" scheme="https://blog.choshokan.cyou/tags/Interrupt/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（三）GPIO</title>
+    <link href="https://blog.choshokan.cyou/2026/02/12/GD32F470-3-GPIO-/"/>
+    <id>https://blog.choshokan.cyou/2026/02/12/GD32F470-3-GPIO-/</id>
+    <published>2026-02-11T16:00:00.000Z</published>
+    <updated>2026-03-11T12:37:16.465Z</updated>
+    
+    
+    <summary type="html">该文档介绍了GD32F470单片机的GPIO（通用输入输出）功能，包括GPIO的基本概念、功能描述以及如何使用GD32F4xx固件库进行GPIO配置和操作。文档详细介绍了GPIO的模式设置、输出选项配置以及输入输出函数的使用方法，帮助读者快速掌握GD32F470单片机的GPIO功能。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="GPIO" scheme="https://blog.choshokan.cyou/tags/GPIO/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（二）时钟系统</title>
+    <link href="https://blog.choshokan.cyou/2026/02/11/GD32F470-2-clock/"/>
+    <id>https://blog.choshokan.cyou/2026/02/11/GD32F470-2-clock/</id>
+    <published>2026-02-10T16:00:00.000Z</published>
+    <updated>2026-02-27T13:06:26.313Z</updated>
+    
+    
+    <summary type="html">GD32F470的时钟系统是其核心组成部分。本文解析了时钟树结构，包括外部晶振、内部RC振荡器、PLL倍频器及分频器，并详细说明了时钟分配到各模块的过程，确保系统高效运行。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="Clock" scheme="https://blog.choshokan.cyou/tags/Clock/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>GD32F470入门教程（一）系统架构</title>
+    <link href="https://blog.choshokan.cyou/2026/02/10/GD32F470-1-system/"/>
+    <id>https://blog.choshokan.cyou/2026/02/10/GD32F470-1-system/</id>
+    <published>2026-02-09T16:00:00.000Z</published>
+    <updated>2026-02-27T13:06:14.624Z</updated>
+    
+    
+    <summary type="html">本文介绍了GD32F470系列MCU的系统架构，包括内核总线、存储器结构、时钟系统、片上外设以及安全管理等核心组成部分。</summary>
+    
+    
+    
+    <category term="GD32F470xx" scheme="https://blog.choshokan.cyou/categories/GD32F470xx/"/>
+    
+    
+    <category term="GD32F470" scheme="https://blog.choshokan.cyou/tags/GD32F470/"/>
+    
+    <category term="System" scheme="https://blog.choshokan.cyou/tags/System/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>STM32Cube_HAL库笔记（十一）-RTC</title>
+    <link href="https://blog.choshokan.cyou/2025/12/20/STM32Cube_HAL-11-/"/>
+    <id>https://blog.choshokan.cyou/2025/12/20/STM32Cube_HAL-11-/</id>
+    <published>2025-12-19T16:00:00.000Z</published>
+    <updated>2025-12-20T14:11:34.626Z</updated>
+    
+    
+    <summary type="html">正在施工ing...</summary>
+    
+    
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/categories/HAL/"/>
+    
+    
+  </entry>
+  
+  <entry>
+    <title>STM32Cube_HAL库笔记（十）-TIM</title>
+    <link href="https://blog.choshokan.cyou/2025/11/23/STM32Cube_HAL-10-TIM/"/>
+    <id>https://blog.choshokan.cyou/2025/11/23/STM32Cube_HAL-10-TIM/</id>
+    <published>2025-11-22T16:00:00.000Z</published>
+    <updated>2026-12-24T09:20:39.574Z</updated>
+    
+    
+    <summary type="html">详解STM32 HAL库中TIM定时器的原理、配置方法以及基础和通用定时器的应用示例。</summary>
+    
+    
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/categories/HAL/"/>
+    
+    
+    <category term="Timer" scheme="https://blog.choshokan.cyou/tags/Timer/"/>
+    
+    <category term="PWM" scheme="https://blog.choshokan.cyou/tags/PWM/"/>
+    
+    <category term="STM32" scheme="https://blog.choshokan.cyou/tags/STM32/"/>
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/tags/HAL/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>STM32Cube_HAL库笔记（九）-CAN</title>
+    <link href="https://blog.choshokan.cyou/2025/11/16/STM32Cube_HAL-9.-CAN/"/>
+    <id>https://blog.choshokan.cyou/2025/11/16/STM32Cube_HAL-9.-CAN/</id>
+    <published>2025-11-15T16:00:00.000Z</published>
+    <updated>2025-11-16T09:22:44.339Z</updated>
+    
+    
+    <summary type="html">介绍STM32 HAL库中CAN通信的使用，包括原理、配置和数据传输等。</summary>
+    
+    
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/categories/HAL/"/>
+    
+    
+    <category term="STM32" scheme="https://blog.choshokan.cyou/tags/STM32/"/>
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/tags/HAL/"/>
+    
+    <category term="CAN" scheme="https://blog.choshokan.cyou/tags/CAN/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>STM32Cube_HAL库笔记（八）-SPI</title>
+    <link href="https://blog.choshokan.cyou/2025/11/15/STM32Cube_HAL-8-SPI/"/>
+    <id>https://blog.choshokan.cyou/2025/11/15/STM32Cube_HAL-8-SPI/</id>
+    <published>2025-11-14T16:00:00.000Z</published>
+    <updated>2025-11-15T15:42:41.738Z</updated>
+    
+    
+    <summary type="html">介绍STM32 HAL库中SPI通信的使用，包括W25Q128闪存芯片的读写操作。</summary>
+    
+    
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/categories/HAL/"/>
+    
+    
+    <category term="SPI" scheme="https://blog.choshokan.cyou/tags/SPI/"/>
+    
+    <category term="STM32" scheme="https://blog.choshokan.cyou/tags/STM32/"/>
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/tags/HAL/"/>
+    
+    <category term="W25Q128" scheme="https://blog.choshokan.cyou/tags/W25Q128/"/>
+    
+    <category term="Flash" scheme="https://blog.choshokan.cyou/tags/Flash/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>STM32Cube_HAL库笔记（七）-IIC</title>
+    <link href="https://blog.choshokan.cyou/2025/11/14/STM32Cube_HAL-7-IIC/"/>
+    <id>https://blog.choshokan.cyou/2025/11/14/STM32Cube_HAL-7-IIC/</id>
+    <published>2025-11-13T16:00:00.000Z</published>
+    <updated>2025-11-15T15:39:11.114Z</updated>
+    
+    
+    <summary type="html">讲解STM32 HAL库中IIC通信的实现，包括硬件IIC读取AT24C02等应用。</summary>
+    
+    
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/categories/HAL/"/>
+    
+    
+    <category term="I2C" scheme="https://blog.choshokan.cyou/tags/I2C/"/>
+    
+    <category term="STM32" scheme="https://blog.choshokan.cyou/tags/STM32/"/>
+    
+    <category term="HAL" scheme="https://blog.choshokan.cyou/tags/HAL/"/>
+    
+    <category term="EEPROM" scheme="https://blog.choshokan.cyou/tags/EEPROM/"/>
+    
+  </entry>
+  
+</feed>

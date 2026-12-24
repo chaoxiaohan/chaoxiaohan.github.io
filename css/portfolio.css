@@ -1,0 +1,118 @@
+/* About page */
+.about-board [hidden] { display:none !important }
+.about-board :is(.bio-calendar,.bio-portfolio,.bio-counts) { grid-column:1/-1; min-width:0 }
+.about-board .bio-intro { align-content: center }
+.about-board .bio-cover { flex-direction:row; flex-wrap:wrap; gap:16px; padding:24px }
+.about-board .bio-cover img { height:132px; width:132px; flex-shrink:0 }
+.about-board .bio-cover h1 { font-size:26px }
+.about-board .bio-cover nav { gap:6px; margin-top:12px }
+.about-board .bio-cover nav a { padding:0 10px; font-size:13px }
+.portfolio-head, .calendar-controls, .calendar-foot, .calendar-key, .calendar-summary, .portfolio-filter, .project-meta, .project-stack { display:flex; align-items:center; gap:10px }
+.portfolio-head, .calendar-foot { justify-content:space-between; flex-wrap:wrap }
+.portfolio-head h2 { margin:0; line-height:1.55 }
+.portfolio-head h2 a { color:var(--ink) }
+.portfolio-head h2 a:hover { color:var(--rose) }
+.portfolio-head h2 i { margin-right:5px }
+.about-board :is(button,select) { cursor:pointer; border:0; font:inherit; padding:0; color:inherit }
+.about-board .portfolio-head :is(button,select), .about-board .project-more {
+  border-radius:13px; padding:7px 13px; color:var(--muted); background:var(--soft);
+  font-size:14px; font-weight:bold; line-height:1.5; transition:color .2s,background .2s;
+}
+.about-board .portfolio-head :is(button,select):hover, .about-board .project-more:hover,
+.about-board .portfolio-filter button[aria-pressed="true"] { color:var(--rose); background:var(--accent-bg) }
+.about-board .calendar-controls button { width:35px; height:35px; padding:0; display:grid; place-items:center }
+.about-board .calendar-controls :disabled { cursor:progress; opacity:.7 }
+@keyframes calendar-turn { to { transform:rotate(360deg) } }
+.station-site:not(.motion-off) .calendar-refresh:disabled svg { animation:calendar-turn 1.3s linear infinite }
+.bio-calendar { --gap:4px; --c0:#ecf1f7; --c1:#afe7ce; --c2:#62cd9c; --c3:#26a578; --c4:#097057; font-variant-numeric:tabular-nums }
+[theme="dark"] .bio-calendar { --c0:#26334c; --c1:#1b5f55; --c2:#288d70; --c3:#45c892; --c4:#9af2c8 }
+.calendar-summary { flex-wrap:wrap; column-gap:22px; row-gap:0; color:var(--muted); font-size:14px; margin:8px 0 14px }
+.calendar-summary b { color:var(--ink); font-weight:700; font-size:18px }
+.calendar-body { position:relative; display:flex; gap:10px; line-height:1; color:var(--muted); font-size:12px }
+.calendar-scroll { overflow-x:auto; min-width:0; flex:1; scrollbar-width:thin; scrollbar-color:var(--rule) transparent; padding:0 3px 4px }
+.calendar-matrix { min-width:780px }
+.calendar-months, .calendar-days { display:grid; grid-template-columns:repeat(var(--weeks),minmax(0,1fr)); gap:var(--gap) }
+.calendar-months { height:25px }
+.calendar-months span { white-space:nowrap }
+.calendar-weekdays { display:grid; padding:25px 0 4px; gap:var(--gap); grid-template-rows:repeat(7,1fr); align-items:center }
+.calendar-weekdays span:first-child { grid-row:2 }
+.calendar-weekdays span:nth-child(2) { grid-row:4 }
+.calendar-weekdays span:last-child { grid-row:6 }
+.calendar-days { grid-template-rows:repeat(7,1fr); grid-auto-flow:column }
+.bio-calendar [data-level] { background:var(--c0); aspect-ratio:1; border-radius:4px; box-shadow:inset 0 0 0 1px #11294d09 }
+.bio-calendar [data-level="1"] { background:var(--c1) }
+.bio-calendar [data-level="2"] { background:var(--c2) }
+.bio-calendar [data-level="3"] { background:var(--c3) }
+.bio-calendar [data-level="4"] { background:var(--c4) }
+.calendar-days button { display:block; min-width:0; width:100%; transition:scale .17s }
+.calendar-days button:is(:hover,:focus-visible) { outline:2px solid var(--ink); outline-offset:0; scale:1.09; z-index:1 }
+.calendar-tip { position:absolute; max-width:100%; box-sizing:border-box; padding:9px 13px; border-radius:10px; background:var(--ink); color:var(--paper); z-index:3; pointer-events:none; white-space:nowrap; box-shadow:var(--depth); font-size:13px }
+.calendar-foot { margin-top:9px; font-size:12px; color:var(--muted); gap:6px }
+.calendar-key { gap:5px }
+.calendar-key i { display:inline-block; width:13px; border-radius:3px }
+.bio-portfolio { scroll-margin-top:104px }
+.bio-portfolio h2 small { margin-left:4px; font-size:14px; font-weight:600; color:var(--muted); vertical-align:3px }
+.portfolio-filter { flex-wrap:wrap; gap:7px }
+.project-grid { margin-top:22px; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px }
+.project-grid .project-item {
+  --tone:#3473b7; --wash:#dceefa; position:relative; min-width:0; display:flex; flex-direction:column;
+  margin:0; border:1px solid var(--rule); border-radius:18px; padding:19px 20px; line-height:1.65;
+  background:linear-gradient(135deg,color-mix(in srgb,var(--wash) 34%,var(--panel)),var(--panel) 70%);
+  transition:translate .25s,box-shadow .25s,border-color .25s;
+}
+.project-grid .project-item[data-icon="signal"],.project-grid .project-item[data-icon="camera"] { --tone:#7951b5; --wash:#ebdfff }
+.project-grid .project-item[data-icon="leaf"],.project-grid .project-item[data-icon="cube"] { --tone:#14816d; --wash:#d4f4e8 }
+.project-grid .project-item[data-icon="target"],.project-grid .project-item[data-icon="phone"] { --tone:#bf4271; --wash:#ffe1eb }
+[theme="dark"] .project-grid .project-item { background:linear-gradient(135deg,color-mix(in srgb,var(--tone) 22%,var(--panel)),var(--panel) 85%) }
+.project-meta { font-size:13px; font-weight:600; color:var(--muted); line-height:1.4 }
+.project-meta svg { flex-shrink:0; color:var(--tone); padding:8px; background:var(--wash); border-radius:12px }
+.project-meta strong { white-space:nowrap; margin-left:auto; color:#89520b; font-size:13px; padding:5px 11px; border-radius:20px; background:#ffecbb }
+.project-item h3 { margin:14px 0 6px; color:var(--ink); font-size:18px; font-weight:bold }
+.project-item h3 a { color:inherit }
+.project-item h3 a::before { content:""; position:absolute; inset:0; border-radius:18px }
+.project-item h3 span { font-weight:400; color:var(--rose) }
+.project-item p { font-size:14px; color:var(--muted); margin-bottom:18px; text-wrap:pretty }
+.project-stack { gap:6px; flex-wrap:wrap; margin-top:auto }
+.project-stack span { border-radius:8px; font-size:12px; background:var(--soft); color:var(--body-text); padding:3px 8px }
+.project-item:has(a):is(:hover,:focus-within) { translate:0 -4px; box-shadow:var(--depth); border-color:var(--primary) }
+.about-board .project-more { display:block; margin:20px auto 0; padding-inline:21px }
+.about-board .bio-skills { grid-column:span 7 }
+.skill-row { display:flex; gap:12px; align-items:baseline; padding:12px 0; border-top:1px solid var(--rule) }
+.skill-row h3 { color:var(--muted); width:90px; flex-shrink:0; font-size:14px; font-weight:bold }
+.skill-row ul { gap:6px }
+.skill-row li { margin:0; border-radius:10px; font-size:13px; padding:4px 10px }
+.about-board .bio-counts { display:flex; align-items:center; gap:24px }
+.bio-counts h2 { margin:0 }
+.bio-counts > div { flex:1; margin:0 }
+.bio-counts b { font-size:30px }
+@media(max-width:1023px) {
+  .project-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .about-board .bio-skills { grid-column:span 6 }
+  .skill-row { display:block }
+  .skill-row h3 { margin-bottom:6px }
+  .bio-calendar { --gap:3px }
+}
+@media(max-width:760px) {
+  .about-board .bio-skills { grid-column:1 }
+  .about-board .bio-cover { padding:20px; gap:8px }
+  .about-board .bio-cover img { width:92px; height:92px }
+  .about-board .bio-cover h1 { font-size:24px }
+  .portfolio-head h2 { font-size:19px }
+  .bio-calendar .portfolio-head { gap:4px }
+  .calendar-controls { gap:5px }
+  .about-board .bio-calendar,.about-board .bio-portfolio { padding:18px 14px }
+  .about-board .portfolio-head :is(button,select) { padding:6px 9px; font-size:13px }
+  .about-board .calendar-controls button { padding:0; width:32px; height:32px }
+  .calendar-summary { font-size:12px; column-gap:12px; margin:10px 0 14px }
+  .calendar-summary b { font-size:15px }
+  .calendar-body { gap:5px }
+  .calendar-foot { font-size:11px }
+  .calendar-key { gap:3px }
+  .calendar-key i { width:10px }
+  .project-grid { grid-template-columns:1fr; margin-top:14px }
+  .project-grid .project-item { padding:16px }
+  .portfolio-filter { gap:5px }
+  .about-board .bio-counts { display:block }
+  .bio-counts > div { margin-top:10px }
+  .bio-counts b { font-size:24px }
+}
