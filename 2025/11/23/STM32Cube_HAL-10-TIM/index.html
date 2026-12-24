@@ -37,7 +37,7 @@
   <meta name="description" content="详解STM32 HAL库中TIM定时器的原理、配置方法以及基础和通用定时器的应用示例。">
 <meta property="og:type" content="article">
 <meta property="og:title" content="STM32Cube_HAL库笔记（十）-TIM">
-<meta property="og:url" content="https://blog.chaoxiaohan.cyou/2025/11/23/STM32Cube_HAL-10-TIM/index.html">
+<meta property="og:url" content="https://blog.choshokan.cyou/2025/11/23/STM32Cube_HAL-10-TIM/index.html">
 <meta property="og:site_name" content="超小韓の个人博客">
 <meta property="og:description" content="详解STM32 HAL库中TIM定时器的原理、配置方法以及基础和通用定时器的应用示例。">
 <meta property="og:locale" content="zh_CN">
@@ -198,7 +198,6 @@
         
           <a class="link-btn" target="_blank" rel="noopener" href="https://github.com/chaoxiaohan/" title="GitHub"><i class="fa-brands fa-github"></i></a>
         
-          <a class="link-btn" href="mailto:chaoxiaohan@chaoxiaohan.cyou" title="Email"><i class="fa-solid fa-envelope"></i></a>
          
       </div>  
     </div>
@@ -983,7 +982,7 @@
 <p>函数的传入参数<code>htim</code>是定时器指针，通过<code>htim-&gt;Instance</code>可判断具体是哪个定时器。中断回调函数是可重入的，即使TIM6和TIM7的中断同时发生，它们的中断事件也会被执行。</p>
 <p>构建项目无误后，下载到开发板上测试，运行时会发现LED1周期性闪烁（周期500ms），按下KeyRight键后LED2点亮，2000ms后LED2翻转熄灭（因TIM7是单次定时模式，只中断一次）。</p>
 <h1 id="二、通用定时器"><a href="#二、通用定时器" class="headerlink" title="二、通用定时器"></a>二、通用定时器</h1><blockquote>
-<p>本部分部分内容在<a href="https://blog.chaoxiaohan.cyou/2025/10/08/STM32Cube_HAL-2-PWM/">STM32Cube_HAL库笔记（二）-PWM | 超小韓の个人博客</a></p>
+<p>本部分部分内容在<a href="https://blog.choshokan.cyou/2025/10/08/STM32Cube_HAL-2-PWM/">STM32Cube_HAL库笔记（二）-PWM | 超小韓の个人博客</a></p>
 </blockquote>
 <h2 id="经典功能原理以及HAL库函数"><a href="#经典功能原理以及HAL库函数" class="headerlink" title="经典功能原理以及HAL库函数"></a>经典功能原理以及HAL库函数</h2><h3 id="生成-PWM-波"><a href="#生成-PWM-波" class="headerlink" title="生成 PWM 波"></a>生成 PWM 波</h3><h4 id="生成-PWM-波的原理"><a href="#生成-PWM-波的原理" class="headerlink" title="生成 PWM 波的原理"></a><strong>生成 PWM 波的原理</strong></h4><p>PWM（Pulse Width Modulation）即脉冲宽度调制，是对模拟信号电平进行数字编码的方式。PWM 波是具有一定占空比的方波信号，通过定时器设置可控制其频率和占空比，从而对模拟电压进行数字编码。理论上，只要带宽足够（PWM 波频率足够高），任何模拟值都可通过 PWM 编码。使用递增计数定时器、边沿对齐方式生成 PWM 波的工作原理如下：</p>
 <ul>
@@ -1196,7 +1195,7 @@
 <li><img src="https://picgo-chaoxiaohan.oss-cn-qingdao.aliyuncs.com/img/image-20251123223803974.png" alt="image-20251123223803974"></li>
 </ul>
 <h4 id="测量-PWM-波参数的相关-HAL-函数"><a href="#测量-PWM-波参数的相关-HAL-函数" class="headerlink" title="测量 PWM 波参数的相关 HAL 函数"></a>测量 PWM 波参数的相关 HAL 函数</h4><p>PWM 输入模式就是输入捕获模式的一个特例，使用的就是表 10-3 中输入捕获相关的 HAL 函数。我们将在后面的示例 3 里介绍测量 PWM 波周期和脉宽的原理。</p>
-<p>例程详见<a href="https://blog.chaoxiaohan.cyou/2025/10/08/STM32Cube_HAL-2-PWM/">STM32Cube_HAL库笔记（二）-PWM | 超小韓の个人博客</a></p>
+<p>例程详见<a href="https://blog.choshokan.cyou/2025/10/08/STM32Cube_HAL-2-PWM/">STM32Cube_HAL库笔记（二）-PWM | 超小韓の个人博客</a></p>
 <h3 id="定时器同步"><a href="#定时器同步" class="headerlink" title="定时器同步"></a>定时器同步</h3><p>两个或多个定时器可以内部连接，实现定时器同步或串联。某个工作于主模式的定时器，可以对另一个工作于从模式的定时器执行复位、启动、停止操作，或为其提供时钟。定时器之间的连接可以实现如下一些功能。</p>
 <ul>
 <li>将一个定时器用作另一个定时器的预分频器。</li>
